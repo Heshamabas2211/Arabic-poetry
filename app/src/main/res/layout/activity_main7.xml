@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/las"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity7">
+
+    <EditText
+        android:paddingTop="150dp"
+        android:id="@+id/inputText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="أدخل ابيات الشعر هنا"
+        android:gravity="center"
+        android:inputType="textMultiLine"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/submitButton"
+        android:layout_width="match_parent"
+        android:textSize="40dp"
+        android:fontFamily="@font/myfont"
+
+        android:textColor="#4b270a"
+        app:backgroundTint="#804b270a"
+        android:layout_height="wrap_content"
+        android:text="تحليل الأبيات" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:layout_marginTop="16dp">
+    <EditText
+        android:id="@+id/outputText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:fontFamily="@font/myfont"
+        android:textColor="#4b270a"
+
+        android:background="@drawable/edittext_border"
+        android:textSize="40sp"
+        android:layout_marginTop="16dp" />
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/tory"
+    tools:context=".MainActivity2">
+
+
+    <Button
+        android:visibility="gone"
+        android:id="@+id/button"
+        android:layout_width="280dp"
+        android:layout_height="65dp"
+        android:fontFamily="@font/myfont"
+        android:text="تحليل الشعر"
+        android:textColor="#4b270a"
+
+        android:textSize="40dp"
+        app:backgroundTint="#804b270a"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.308" />
+
+    <Button
+        android:visibility="gone"
+        android:id="@+id/button2"
+        android:layout_width="280dp"
+        android:layout_height="65dp"
+
+        android:fontFamily="@font/myfont"
+        android:text="البحث عن التفعيلات"
+        android:textColor="#4b270a"
+        android:textSize="38dp"
+        app:backgroundTint="#804b270a"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.443" />
+
+    <Button
+        android:visibility="gone"
+        android:id="@+id/button3"
+        android:layout_width="280dp"
+        android:layout_height="65dp"
+
+        android:fontFamily="@font/myfont"
+        android:text="معلومات عن البحور"
+        android:textColor="#4b270a"
+        android:textSize="38dp"
+        app:backgroundTint="#804b270a"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.57" />
+
+
+
+    <LinearLayout
+        android:id="@+id/thlel"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginHorizontal="2dp"
+        android:layout_weight="1"
+        android:background="@drawable/homebtn"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.759"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.305">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:fontFamily="@font/myfont"
+            android:gravity="center"
+            android:text="تحليل الشعر"
+            android:textAllCaps="true"
+            android:textColor="#FFC400"
+            android:textSize="25dp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:src="@drawable/poetry" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/sech"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginHorizontal="2dp"
+        android:layout_weight="1"
+        android:background="@drawable/homebtn"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.233"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.305">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:fontFamily="@font/myfont"
+            android:gravity="center"
+            android:text="بحث"
+            android:textAllCaps="true"
+            android:textColor="#FFC400"
+            android:textSize="25dp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:src="@drawable/search" />
+
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/tsh"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginHorizontal="2dp"
+        android:layout_weight="1"
+        android:background="@drawable/homebtn"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.756"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.52">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:fontFamily="@font/myfont"
+            android:gravity="center"
+            android:text="التشكيل"
+            android:textAllCaps="true"
+            android:textColor="#FFC400"
+            android:textSize="25dp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:src="@drawable/tsh" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ai"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginHorizontal="2dp"
+        android:layout_weight="1"
+        android:background="@drawable/homebtn"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.237"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.52">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:fontFamily="@font/myfont"
+            android:gravity="center"
+            android:text="مساعدك الذكي"
+            android:textAllCaps="true"
+            android:textColor="#FFC400"
+            android:textSize="22dp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:src="@drawable/ai" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/grammer"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginHorizontal="2dp"
+        android:layout_weight="1"
+        android:background="@drawable/homebtn"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.751"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.737">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:fontFamily="@font/myfont"
+            android:gravity="center"
+            android:text="المدقق الغوي"
+            android:textAllCaps="true"
+            android:textColor="#FFC400"
+            android:textSize="22dp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:src="@drawable/dd" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/help"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginHorizontal="2dp"
+        android:layout_weight="1"
+        android:background="@drawable/homebtn"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.241"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.737">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:fontFamily="@font/myfont"
+            android:gravity="center"
+            android:text="أختبر شعرك"
+            android:textAllCaps="true"
+            android:textColor="#FFC400"
+            android:textSize="22dp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:src="@drawable/exam" />
+
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

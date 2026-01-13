@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/las"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity6">
+
+    <EditText
+        android:paddingTop="150dp"
+        android:id="@+id/inputText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="أدخل النص هنا"
+        android:gravity="center"
+        android:inputType="textMultiLine"
+        android:layout_marginBottom="16dp" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="5dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="15dp"
+        android:background="#4b270a" />
+
+    <Button
+        android:id="@+id/submitButton"
+        android:layout_width="match_parent"
+        android:textSize="40dp"
+        android:fontFamily="@font/myfont"
+
+        android:textColor="#4b270a"
+        app:backgroundTint="#804b270a"
+        android:layout_height="wrap_content"
+        android:text="إضافة التشكيل" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="5dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="15dp"
+        android:background="#4b270a" />
+
+    <EditText
+        android:id="@+id/outputText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FF0000"
+        android:textAlignment="center"
+        android:lines="2"
+        android:fontFamily="@font/myfont"
+
+        android:background="@drawable/edittext_border"
+        android:textSize="40sp"
+        android:layout_marginTop="16dp" />
+</LinearLayout>

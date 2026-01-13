@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/las"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity5">
+
+    <TextView
+        android:id="@+id/titleText2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/myfont"
+        android:gravity="center"
+        android:paddingBottom="16dp"
+        android:text=""
+        android:textAlignment="center"
+
+        android:textColor="#4b270a"
+        android:textSize="40sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/myfont"
+        android:gravity="center"
+        android:paddingBottom="16dp"
+        android:text="البحث"
+        android:textAlignment="center"
+
+        android:textColor="#4b270a"
+        android:textSize="40sp"
+        android:textStyle="bold" />
+
+    <!-- حقل إدخال الشعر -->
+    <EditText
+        android:id="@+id/poemInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/edittext_border"
+        android:hint="أدخل التفعيلات الشعرية هنا (اتركها فارغه في حال البحث عن بحر)"
+        android:inputType="textMultiLine"
+        android:lines="3"
+        android:padding="10dp"
+        android:scrollbars="vertical"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textColorHint="#BF9F87"
+        android:textDirection="rtl" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="5dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="15dp"
+        android:background="#4b270a" />
+
+    <EditText
+        android:id="@+id/poemInput1"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/edittext_border"
+        android:hint="أدخل اسم البحر هنا (اتركها فارغة في حال البحث عن تفعيلات)"
+        android:inputType="textMultiLine"
+        android:lines="3"
+        android:padding="10dp"
+        android:scrollbars="vertical"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textColorHint="#BF9F87"
+        android:textDirection="rtl" />
+
+    <!-- زر التحليل -->
+    <Button
+        android:id="@+id/analyzeButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#804b270a"
+        android:fontFamily="@font/myfont"
+        android:padding="1dp"
+        android:text="بحث"
+        android:textColor="#BF9F87"
+        android:textSize="50sp" />
+
+    <!-- عرض النتائج -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="195dp"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/resultText"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/edittext_border"
+            android:fontFamily="@font/myfont"
+            android:gravity="center"
+            android:hint="نتيجة البحث ستظهر هنا"
+            android:padding="16dp"
+            android:paddingTop="20dp"
+            android:textColor="#4b270a"
+            android:textSize="40sp"
+            android:visibility="visible" />
+    </ScrollView>
+
+</LinearLayout>
